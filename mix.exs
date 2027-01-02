@@ -18,6 +18,7 @@ defmodule OctridevNeon.MixProject do
       description: "Elixir client for the Neon API",
       package: package(),
       docs: docs(),
+      escript: [main_module: OctridevNeon.CLI, name: "octridev-neon-cli", emu_args: "+Bd"],
       dialyzer: [
         plt_add_apps: [:mix, :ex_unit],
         # Dialyzer checks this package itself, so its cache holds only the dependencies.

@@ -4,7 +4,7 @@
 defmodule OctridevNeon.Functions do
   @moduledoc "These methods allow you to create and manage functions on your Neon branches."
 
-  alias OctridevNeon.{Client, Error}
+  alias OctridevNeon.{Client, Error, PageStream}
   alias OctridevNeon.Internal.Operation
 
   alias OctridevNeon.Models.{
@@ -14,6 +14,7 @@ defmodule OctridevNeon.Functions do
     GeneralError,
     ListFunctionsCustomDomainsResponse,
     ListFunctionsResponse,
+    NeonFunction,
     NeonFunctionDeploymentResponse,
     NeonFunctionResponse,
     NeonFunctionUpdateRequest,
@@ -68,6 +69,24 @@ defmodule OctridevNeon.Functions do
   @spec list!(Client.t(), String.t(), String.t(), list_options()) :: ListFunctionsResponse.t()
   def list!(%Client{} = client, project_id, branch_id, opts \\ []) do
     client |> list(project_id, branch_id, opts) |> Error.unwrap!()
+  end
+
+  @doc """
+  The items of `list/4` across every page, fetched as they are read. Takes the
+  same arguments, and raises an error where that function returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Functions.list_stream!("a", "a")
+      |> Enum.take(100)
+  """
+  @spec list_stream!(Client.t(), String.t(), String.t(), list_options()) :: PageStream.t(NeonFunction.t())
+  def list_stream!(%Client{} = client, project_id, branch_id, opts \\ []) do
+    PageStream.new(&list(client, project_id, branch_id, &1), opts,
+      items: [:functions],
+      next: {:cursor, :cursor, [path: [:pagination, :next]]}
+    )
   end
 
   @doc """
@@ -630,6 +649,26 @@ defmodule OctridevNeon.Functions do
           ListFunctionsCustomDomainsResponse.t()
   def list_custom_domains!(%Client{} = client, project_id, branch_id, opts \\ []) do
     client |> list_custom_domains(project_id, branch_id, opts) |> Error.unwrap!()
+  end
+
+  @doc """
+  The items of `list_custom_domains/4` across every page, fetched as they are
+  read. Takes the same arguments, and raises an error where that function
+  returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Functions.list_custom_domains_stream!("a", "a")
+      |> Enum.take(100)
+  """
+  @spec list_custom_domains_stream!(Client.t(), String.t(), String.t(), list_custom_domains_options()) ::
+          PageStream.t(CustomDomain.t())
+  def list_custom_domains_stream!(%Client{} = client, project_id, branch_id, opts \\ []) do
+    PageStream.new(&list_custom_domains(client, project_id, branch_id, &1), opts,
+      items: [:custom_domains],
+      next: {:cursor, :cursor, [path: [:pagination, :next]]}
+    )
   end
 
   @doc """

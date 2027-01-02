@@ -49,7 +49,8 @@ defmodule OctridevNeon.Internal.Transport do
     started = System.monotonic_time(:millisecond)
 
     with {:ok, request} <- build(operation, client, accept, options),
-         {:ok, response, attempts} <- attempt(request, operation, client, 1),
+         {:ok, response, attempts} <-
+           request |> attempt(operation, client, 1) |> explain(request, operation, client),
          {:ok, data} <- read.(response) do
       duration = System.monotonic_time(:millisecond) - started
       envelope = envelope(response, data, duration, attempts)
@@ -57,6 +58,19 @@ defmodule OctridevNeon.Internal.Transport do
       {:ok, envelope}
     end
   end
+
+  # An API that refuses a request without a credential may not say that one is missing.
+  defp explain({:error, %HTTPError{status: status} = error}, request, operation, client) when status in [401, 403] do
+    with {:ok, base} <- base_url(operation, client),
+         true <- same_origin?(request.url, base) and without_credentials(request) == request do
+      {:error,
+       %{error | advice: "The request carried no credential. Set :bearer_auth, or NEON_API_KEY in the environment."}}
+    else
+      _signed_or_elsewhere -> {:error, error}
+    end
+  end
+
+  defp explain(result, _request, _operation, _client), do: result
 
   # A setting of the call wins over one of the operation, and that over the client's.
   defp configure(client, operation, options) do

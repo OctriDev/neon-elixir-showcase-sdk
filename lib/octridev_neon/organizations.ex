@@ -4,7 +4,7 @@
 defmodule OctridevNeon.Organizations do
   @moduledoc "These methods allow you to manage your Neon organizations."
 
-  alias OctridevNeon.{Client, Error}
+  alias OctridevNeon.{Client, Error, PageStream}
   alias OctridevNeon.Internal.Operation
 
   alias OctridevNeon.Models.{
@@ -12,6 +12,7 @@ defmodule OctridevNeon.Organizations do
     LimitsUnsatisfiedResponse,
     ListOrganizationsMembersResponse,
     Member,
+    MemberWithUser,
     Organization,
     OrganizationInvitationsResponse,
     OrganizationInvitesCreateRequest,
@@ -334,6 +335,24 @@ defmodule OctridevNeon.Organizations do
   @spec list_members!(Client.t(), String.t(), list_members_options()) :: ListOrganizationsMembersResponse.t()
   def list_members!(%Client{} = client, org_id, opts \\ []) do
     client |> list_members(org_id, opts) |> Error.unwrap!()
+  end
+
+  @doc """
+  The items of `list_members/3` across every page, fetched as they are read.
+  Takes the same arguments, and raises an error where that function returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Organizations.list_members_stream!("a")
+      |> Enum.take(100)
+  """
+  @spec list_members_stream!(Client.t(), String.t(), list_members_options()) :: PageStream.t(MemberWithUser.t())
+  def list_members_stream!(%Client{} = client, org_id, opts \\ []) do
+    PageStream.new(&list_members(client, org_id, &1), opts,
+      items: [:members],
+      next: {:cursor, :cursor, [path: [:pagination, :next]]}
+    )
   end
 
   @doc """

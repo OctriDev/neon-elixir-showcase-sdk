@@ -39,7 +39,10 @@
           "a",
           "a",
           {
-            "org_id": "org-cool-darkness-12345678"
+            "$model": "OctridevNeon.Models.AcceptProjectTransferRequestRequest",
+            "fields": {
+              "org_id": "org-cool-darkness-12345678"
+            }
           }
         ],
         "options": {}
@@ -92,7 +95,10 @@
           "a",
           "a",
           {
-            "org_id": "org-cool-darkness-12345678"
+            "$model": "OctridevNeon.Models.AcceptProjectTransferRequestRequest",
+            "fields": {
+              "org_id": "org-cool-darkness-12345678"
+            }
           }
         ],
         "options": {}
@@ -136,8 +142,11 @@
         "arguments": [
           "a",
           {
-            "domain": "https://example.com",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthAddDomainToRedirectURIWhitelistRequest",
+            "fields": {
+              "domain": "https://example.com",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -186,8 +195,11 @@
         "arguments": [
           "a",
           {
-            "domain": "https://example.com",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthAddDomainToRedirectURIWhitelistRequest",
+            "fields": {
+              "domain": "https://example.com",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -242,10 +254,13 @@
         "arguments": [
           "a",
           {
-            "id": "google",
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthAddOAuthProviderRequest",
+            "fields": {
+              "id": "google",
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -300,10 +315,13 @@
         "arguments": [
           "a",
           {
-            "id": "google",
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthAddOAuthProviderRequest",
+            "fields": {
+              "id": "google",
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -362,10 +380,13 @@
           "a",
           "a",
           {
-            "id": "google",
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthAddOAuthProviderRequest",
+            "fields": {
+              "id": "google",
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -424,10 +445,13 @@
           "a",
           "a",
           {
-            "id": "google",
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthAddOAuthProviderRequest",
+            "fields": {
+              "id": "google",
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -475,8 +499,11 @@
           "a",
           "a",
           {
-            "domain": "https://example.com",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthAddDomainToRedirectURIWhitelistRequest",
+            "fields": {
+              "domain": "https://example.com",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -529,8 +556,11 @@
           "a",
           "a",
           {
-            "domain": "https://example.com",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthAddDomainToRedirectURIWhitelistRequest",
+            "fields": {
+              "domain": "https://example.com",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -616,14 +646,17 @@
         "arguments": [
           "a",
           {
-            "jwks_url": "https://example.com",
-            "provider_name": "Example Name",
-            "branch_id": "a",
-            "jwt_audience": "jwt_audience",
-            "role_names": [
-              "Example Name"
-            ],
-            "skip_role_creation": false
+            "$model": "OctridevNeon.Models.AddProjectJWKSRequest",
+            "fields": {
+              "jwks_url": "https://example.com",
+              "provider_name": "Example Name",
+              "branch_id": "a",
+              "jwt_audience": "jwt_audience",
+              "role_names": [
+                "Example Name"
+              ],
+              "skip_role_creation": false
+            }
           }
         ],
         "options": {}
@@ -686,14 +719,17 @@
         "arguments": [
           "a",
           {
-            "jwks_url": "https://example.com",
-            "provider_name": "Example Name",
-            "branch_id": "a",
-            "jwt_audience": "jwt_audience",
-            "role_names": [
-              "Example Name"
-            ],
-            "skip_role_creation": false
+            "$model": "OctridevNeon.Models.AddProjectJWKSRequest",
+            "fields": {
+              "jwks_url": "https://example.com",
+              "provider_name": "Example Name",
+              "branch_id": "a",
+              "jwt_audience": "jwt_audience",
+              "role_names": [
+                "Example Name"
+              ],
+              "skip_role_creation": false
+            }
           }
         ],
         "options": {}
@@ -742,7 +778,10 @@
           "region-1",
           "vpc_endpoint-1",
           {
-            "label": "label"
+            "$model": "OctridevNeon.Models.VPCEndpointAssignment",
+            "fields": {
+              "label": "label"
+            }
           }
         ],
         "options": {}
@@ -796,7 +835,10 @@
           "region-1",
           "vpc_endpoint-1",
           {
-            "label": "label"
+            "$model": "OctridevNeon.Models.VPCEndpointAssignment",
+            "fields": {
+              "label": "label"
+            }
           }
         ],
         "options": {}
@@ -841,7 +883,10 @@
           "a",
           "vpc_endpoint-1",
           {
-            "label": "label"
+            "$model": "OctridevNeon.Models.VPCEndpointAssignment",
+            "fields": {
+              "label": "label"
+            }
           }
         ],
         "options": {}
@@ -891,7 +936,10 @@
           "a",
           "vpc_endpoint-1",
           {
-            "label": "label"
+            "$model": "OctridevNeon.Models.VPCEndpointAssignment",
+            "fields": {
+              "label": "label"
+            }
           }
         ],
         "options": {}
@@ -1156,7 +1204,10 @@
         "itemPath": null,
         "arguments": [
           {
-            "key_name": "mykey"
+            "$model": "OctridevNeon.Models.ApiKeyCreateRequest",
+            "fields": {
+              "key_name": "mykey"
+            }
           }
         ],
         "options": {}
@@ -1198,7 +1249,10 @@
         "itemPath": null,
         "arguments": [
           {
-            "key_name": "mykey"
+            "$model": "OctridevNeon.Models.ApiKeyCreateRequest",
+            "fields": {
+              "key_name": "mykey"
+            }
           }
         ],
         "options": {}
@@ -1255,8 +1309,11 @@
           "a",
           "a",
           {
-            "auth_provider": "mock",
-            "database_name": "Example Name"
+            "$model": "OctridevNeon.Models.EnableNeonAuthIntegrationRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "database_name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -1309,8 +1366,11 @@
           "a",
           "a",
           {
-            "auth_provider": "mock",
-            "database_name": "Example Name"
+            "$model": "OctridevNeon.Models.EnableNeonAuthIntegrationRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "database_name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -1368,11 +1428,14 @@
         "itemPath": null,
         "arguments": [
           {
-            "auth_provider": "mock",
-            "project_id": "wispy-forest-12345678",
-            "branch_id": "br-cool-darkness-12345678",
-            "database_name": "Example Name",
-            "role_name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonAuthCreateIntegrationRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "project_id": "wispy-forest-12345678",
+              "branch_id": "br-cool-darkness-12345678",
+              "database_name": "Example Name",
+              "role_name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -1426,11 +1489,14 @@
         "itemPath": null,
         "arguments": [
           {
-            "auth_provider": "mock",
-            "project_id": "wispy-forest-12345678",
-            "branch_id": "br-cool-darkness-12345678",
-            "database_name": "Example Name",
-            "role_name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonAuthCreateIntegrationRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "project_id": "wispy-forest-12345678",
+              "branch_id": "br-cool-darkness-12345678",
+              "database_name": "Example Name",
+              "role_name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -1479,8 +1545,11 @@
         "itemPath": null,
         "arguments": [
           {
-            "project_id": "wispy-forest-12345678",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthCreateAuthProviderSDKKeysRequest",
+            "fields": {
+              "project_id": "wispy-forest-12345678",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -1525,8 +1594,11 @@
         "itemPath": null,
         "arguments": [
           {
-            "project_id": "wispy-forest-12345678",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthCreateAuthProviderSDKKeysRequest",
+            "fields": {
+              "project_id": "wispy-forest-12345678",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -1574,10 +1646,13 @@
         "itemPath": null,
         "arguments": [
           {
-            "project_id": "a",
-            "auth_provider": "mock",
-            "email": "user@example.com",
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonAuthCreateNewUserRequest",
+            "fields": {
+              "project_id": "a",
+              "auth_provider": "mock",
+              "email": "user@example.com",
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -1628,10 +1703,13 @@
         "itemPath": null,
         "arguments": [
           {
-            "project_id": "a",
-            "auth_provider": "mock",
-            "email": "user@example.com",
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonAuthCreateNewUserRequest",
+            "fields": {
+              "project_id": "a",
+              "auth_provider": "mock",
+              "email": "user@example.com",
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -1706,15 +1784,18 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "redirect_uris": [
-              "https://example.com"
-            ],
-            "type": "confidential",
-            "resources": [
-              "resources"
-            ],
-            "skip_consent": false
+            "$model": "OctridevNeon.Models.NeonAuthOAuthClientCreateRequest",
+            "fields": {
+              "name": "Example Name",
+              "redirect_uris": [
+                "https://example.com"
+              ],
+              "type": "confidential",
+              "resources": [
+                "resources"
+              ],
+              "skip_consent": false
+            }
           }
         ],
         "options": {}
@@ -1780,15 +1861,18 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "redirect_uris": [
-              "https://example.com"
-            ],
-            "type": "confidential",
-            "resources": [
-              "resources"
-            ],
-            "skip_consent": false
+            "$model": "OctridevNeon.Models.NeonAuthOAuthClientCreateRequest",
+            "fields": {
+              "name": "Example Name",
+              "redirect_uris": [
+                "https://example.com"
+              ],
+              "type": "confidential",
+              "resources": [
+                "resources"
+              ],
+              "skip_consent": false
+            }
           }
         ],
         "options": {}
@@ -1838,8 +1922,11 @@
           "a",
           "a",
           {
-            "email": "user@example.com",
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.CreateBranchNeonAuthNewUserRequest",
+            "fields": {
+              "email": "user@example.com",
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -1892,8 +1979,11 @@
           "a",
           "a",
           {
-            "email": "user@example.com",
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.CreateBranchNeonAuthNewUserRequest",
+            "fields": {
+              "email": "user@example.com",
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -2033,9 +2123,15 @@
         "arguments": [
           "a",
           {
-            "branch": {
-              "parent_id": "br-aged-salad-637688",
-              "name": "mybranch"
+            "$model": "OctridevNeon.Models.CreateBranchRequest",
+            "fields": {
+              "branch": {
+                "$model": "OctridevNeon.Models.BranchCreateRequest.Branch",
+                "fields": {
+                  "parent_id": "br-aged-salad-637688",
+                  "name": "mybranch"
+                }
+              }
             }
           }
         ],
@@ -2087,9 +2183,15 @@
         "arguments": [
           "a",
           {
-            "branch": {
-              "parent_id": "br-aged-salad-637688",
-              "name": "mybranch"
+            "$model": "OctridevNeon.Models.CreateBranchRequest",
+            "fields": {
+              "branch": {
+                "$model": "OctridevNeon.Models.BranchCreateRequest.Branch",
+                "fields": {
+                  "parent_id": "br-aged-salad-637688",
+                  "name": "mybranch"
+                }
+              }
             }
           }
         ],
@@ -2279,59 +2381,83 @@
         "arguments": [
           "a",
           {
-            "annotation_value": {
-              "github-commit-ref": "github-branch-name"
-            },
-            "branch_create": {
-              "endpoints": [
-                {
-                  "type": "read_only",
-                  "settings": {
-                    "pg_settings": {
-                      "key": "key"
-                    },
-                    "pgbouncer_settings": {
-                      "key": "key"
-                    },
-                    "preload_libraries": {
-                      "use_defaults": false,
-                      "enabled_libraries": [
-                        "enabled_libraries"
-                      ]
+            "$model": "OctridevNeon.Models.BranchAnonymizedCreateRequest",
+            "fields": {
+              "annotation_value": {
+                "github-commit-ref": "github-branch-name"
+              },
+              "branch_create": {
+                "$model": "OctridevNeon.Models.BranchCreateRequest",
+                "fields": {
+                  "endpoints": [
+                    {
+                      "$model": "OctridevNeon.Models.BranchCreateRequestEndpointOptions",
+                      "fields": {
+                        "type": "read_only",
+                        "settings": {
+                          "$model": "OctridevNeon.Models.EndpointSettingsData",
+                          "fields": {
+                            "pg_settings": {
+                              "key": "key"
+                            },
+                            "pgbouncer_settings": {
+                              "key": "key"
+                            },
+                            "preload_libraries": {
+                              "$model": "OctridevNeon.Models.PreloadLibraries",
+                              "fields": {
+                                "use_defaults": false,
+                                "enabled_libraries": [
+                                  "enabled_libraries"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        "autoscaling_limit_min_cu": 0.25,
+                        "autoscaling_limit_max_cu": 0.25,
+                        "provisioner": "k8s-neonvm",
+                        "suspend_timeout_seconds": -1
+                      }
                     }
-                  },
-                  "autoscaling_limit_min_cu": 0.25,
-                  "autoscaling_limit_max_cu": 0.25,
-                  "provisioner": "k8s-neonvm",
-                  "suspend_timeout_seconds": -1
+                  ],
+                  "branch": {
+                    "$model": "OctridevNeon.Models.BranchCreateRequest.Branch",
+                    "fields": {
+                      "parent_id": "a",
+                      "name": "Example Name",
+                      "parent_lsn": "parent_lsn",
+                      "parent_timestamp": "2024-02-26T12:00:00Z",
+                      "protected": false,
+                      "realtime": {
+                        "$model": "OctridevNeon.Models.RealtimeOptions",
+                        "fields": {
+                          "allowed_origins": [
+                            "*"
+                          ]
+                        }
+                      },
+                      "archived": false,
+                      "init_source": "parent-data",
+                      "expires_at": "2025-06-09T18:02:16Z"
+                    }
+                  }
+                }
+              },
+              "masking_rules": [
+                {
+                  "$model": "OctridevNeon.Models.MaskingRule",
+                  "fields": {
+                    "database_name": "neondb",
+                    "schema_name": "public",
+                    "table_name": "users",
+                    "column_name": "email",
+                    "masking_function": "anon.fake_email()"
+                  }
                 }
               ],
-              "branch": {
-                "parent_id": "a",
-                "name": "Example Name",
-                "parent_lsn": "parent_lsn",
-                "parent_timestamp": "2024-02-26T12:00:00Z",
-                "protected": false,
-                "realtime": {
-                  "allowed_origins": [
-                    "*"
-                  ]
-                },
-                "archived": false,
-                "init_source": "parent-data",
-                "expires_at": "2025-06-09T18:02:16Z"
-              }
-            },
-            "masking_rules": [
-              {
-                "database_name": "neondb",
-                "schema_name": "public",
-                "table_name": "users",
-                "column_name": "email",
-                "masking_function": "anon.fake_email()"
-              }
-            ],
-            "start_anonymization": false
+              "start_anonymization": false
+            }
           }
         ],
         "options": {}
@@ -2431,59 +2557,83 @@
         "arguments": [
           "a",
           {
-            "annotation_value": {
-              "github-commit-ref": "github-branch-name"
-            },
-            "branch_create": {
-              "endpoints": [
-                {
-                  "type": "read_only",
-                  "settings": {
-                    "pg_settings": {
-                      "key": "key"
-                    },
-                    "pgbouncer_settings": {
-                      "key": "key"
-                    },
-                    "preload_libraries": {
-                      "use_defaults": false,
-                      "enabled_libraries": [
-                        "enabled_libraries"
-                      ]
+            "$model": "OctridevNeon.Models.BranchAnonymizedCreateRequest",
+            "fields": {
+              "annotation_value": {
+                "github-commit-ref": "github-branch-name"
+              },
+              "branch_create": {
+                "$model": "OctridevNeon.Models.BranchCreateRequest",
+                "fields": {
+                  "endpoints": [
+                    {
+                      "$model": "OctridevNeon.Models.BranchCreateRequestEndpointOptions",
+                      "fields": {
+                        "type": "read_only",
+                        "settings": {
+                          "$model": "OctridevNeon.Models.EndpointSettingsData",
+                          "fields": {
+                            "pg_settings": {
+                              "key": "key"
+                            },
+                            "pgbouncer_settings": {
+                              "key": "key"
+                            },
+                            "preload_libraries": {
+                              "$model": "OctridevNeon.Models.PreloadLibraries",
+                              "fields": {
+                                "use_defaults": false,
+                                "enabled_libraries": [
+                                  "enabled_libraries"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        "autoscaling_limit_min_cu": 0.25,
+                        "autoscaling_limit_max_cu": 0.25,
+                        "provisioner": "k8s-neonvm",
+                        "suspend_timeout_seconds": -1
+                      }
                     }
-                  },
-                  "autoscaling_limit_min_cu": 0.25,
-                  "autoscaling_limit_max_cu": 0.25,
-                  "provisioner": "k8s-neonvm",
-                  "suspend_timeout_seconds": -1
+                  ],
+                  "branch": {
+                    "$model": "OctridevNeon.Models.BranchCreateRequest.Branch",
+                    "fields": {
+                      "parent_id": "a",
+                      "name": "Example Name",
+                      "parent_lsn": "parent_lsn",
+                      "parent_timestamp": "2024-02-26T12:00:00Z",
+                      "protected": false,
+                      "realtime": {
+                        "$model": "OctridevNeon.Models.RealtimeOptions",
+                        "fields": {
+                          "allowed_origins": [
+                            "*"
+                          ]
+                        }
+                      },
+                      "archived": false,
+                      "init_source": "parent-data",
+                      "expires_at": "2025-06-09T18:02:16Z"
+                    }
+                  }
+                }
+              },
+              "masking_rules": [
+                {
+                  "$model": "OctridevNeon.Models.MaskingRule",
+                  "fields": {
+                    "database_name": "neondb",
+                    "schema_name": "public",
+                    "table_name": "users",
+                    "column_name": "email",
+                    "masking_function": "anon.fake_email()"
+                  }
                 }
               ],
-              "branch": {
-                "parent_id": "a",
-                "name": "Example Name",
-                "parent_lsn": "parent_lsn",
-                "parent_timestamp": "2024-02-26T12:00:00Z",
-                "protected": false,
-                "realtime": {
-                  "allowed_origins": [
-                    "*"
-                  ]
-                },
-                "archived": false,
-                "init_source": "parent-data",
-                "expires_at": "2025-06-09T18:02:16Z"
-              }
-            },
-            "masking_rules": [
-              {
-                "database_name": "neondb",
-                "schema_name": "public",
-                "table_name": "users",
-                "column_name": "email",
-                "masking_function": "anon.fake_email()"
-              }
-            ],
-            "start_anonymization": false
+              "start_anonymization": false
+            }
           }
         ],
         "options": {}
@@ -2566,9 +2716,15 @@
           "a",
           "a",
           {
-            "database": {
-              "name": "mydb",
-              "owner_name": "casey"
+            "$model": "OctridevNeon.Models.DatabaseCreateRequest",
+            "fields": {
+              "database": {
+                "$model": "OctridevNeon.Models.DatabaseCreateRequest.Database",
+                "fields": {
+                  "name": "mydb",
+                  "owner_name": "casey"
+                }
+              }
             }
           }
         ],
@@ -2622,9 +2778,15 @@
           "a",
           "a",
           {
-            "database": {
-              "name": "mydb",
-              "owner_name": "casey"
+            "$model": "OctridevNeon.Models.DatabaseCreateRequest",
+            "fields": {
+              "database": {
+                "$model": "OctridevNeon.Models.DatabaseCreateRequest.Database",
+                "fields": {
+                  "name": "mydb",
+                  "owner_name": "casey"
+                }
+              }
             }
           }
         ],
@@ -2695,8 +2857,14 @@
           "a",
           "a",
           {
-            "role": {
-              "name": "sally"
+            "$model": "OctridevNeon.Models.RoleCreateRequest",
+            "fields": {
+              "role": {
+                "$model": "OctridevNeon.Models.RoleCreateRequest.Role",
+                "fields": {
+                  "name": "sally"
+                }
+              }
             }
           }
         ],
@@ -2749,8 +2917,14 @@
           "a",
           "a",
           {
-            "role": {
-              "name": "sally"
+            "$model": "OctridevNeon.Models.RoleCreateRequest",
+            "fields": {
+              "role": {
+                "$model": "OctridevNeon.Models.RoleCreateRequest.Role",
+                "fields": {
+                  "name": "sally"
+                }
+              }
             }
           }
         ],
@@ -2805,8 +2979,11 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "access_level": "private"
+            "$model": "OctridevNeon.Models.BucketCreateRequest",
+            "fields": {
+              "name": "Example Name",
+              "access_level": "private"
+            }
           }
         ],
         "options": {}
@@ -2859,8 +3036,11 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "access_level": "private"
+            "$model": "OctridevNeon.Models.BucketCreateRequest",
+            "fields": {
+              "name": "Example Name",
+              "access_level": "private"
+            }
           }
         ],
         "options": {}
@@ -2925,11 +3105,14 @@
           "a",
           "a",
           {
-            "scopes": [
-              "storage:read"
-            ],
-            "principal_type": "user",
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.CreateCredentialRequest",
+            "fields": {
+              "scopes": [
+                "storage:read"
+              ],
+              "principal_type": "user",
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -2987,11 +3170,14 @@
           "a",
           "a",
           {
-            "scopes": [
-              "storage:read"
-            ],
-            "principal_type": "user",
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.CreateCredentialRequest",
+            "fields": {
+              "scopes": [
+                "storage:read"
+              ],
+              "principal_type": "user",
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -3073,25 +3259,31 @@
           "a",
           "Example Name",
           {
-            "auth_provider": "neon_auth",
-            "jwks_url": "https://example.com",
-            "provider_name": "Example Name",
-            "jwt_audience": "jwt_audience",
-            "add_default_grants": false,
-            "skip_auth_schema": false,
-            "settings": {
-              "db_aggregates_enabled": true,
-              "db_anon_role": "anonymous",
-              "db_extra_search_path": "db_extra_search_path",
-              "db_max_rows": 1,
-              "db_schemas": [
-                "db_schemas"
-              ],
-              "jwt_role_claim_key": ".role",
-              "jwt_cache_max_lifetime": 1,
-              "openapi_mode": "disabled",
-              "server_cors_allowed_origins": "server_cors_allowed_origins",
-              "server_timing_enabled": false
+            "$model": "OctridevNeon.Models.DataAPICreateRequest",
+            "fields": {
+              "auth_provider": "neon_auth",
+              "jwks_url": "https://example.com",
+              "provider_name": "Example Name",
+              "jwt_audience": "jwt_audience",
+              "add_default_grants": false,
+              "skip_auth_schema": false,
+              "settings": {
+                "$model": "OctridevNeon.Models.DataAPISettings",
+                "fields": {
+                  "db_aggregates_enabled": true,
+                  "db_anon_role": "anonymous",
+                  "db_extra_search_path": "db_extra_search_path",
+                  "db_max_rows": 1,
+                  "db_schemas": [
+                    "db_schemas"
+                  ],
+                  "jwt_role_claim_key": ".role",
+                  "jwt_cache_max_lifetime": 1,
+                  "openapi_mode": "disabled",
+                  "server_cors_allowed_origins": "server_cors_allowed_origins",
+                  "server_timing_enabled": false
+                }
+              }
             }
           }
         ],
@@ -3177,25 +3369,31 @@
           "a",
           "Example Name",
           {
-            "auth_provider": "neon_auth",
-            "jwks_url": "https://example.com",
-            "provider_name": "Example Name",
-            "jwt_audience": "jwt_audience",
-            "add_default_grants": false,
-            "skip_auth_schema": false,
-            "settings": {
-              "db_aggregates_enabled": true,
-              "db_anon_role": "anonymous",
-              "db_extra_search_path": "db_extra_search_path",
-              "db_max_rows": 1,
-              "db_schemas": [
-                "db_schemas"
-              ],
-              "jwt_role_claim_key": ".role",
-              "jwt_cache_max_lifetime": 1,
-              "openapi_mode": "disabled",
-              "server_cors_allowed_origins": "server_cors_allowed_origins",
-              "server_timing_enabled": false
+            "$model": "OctridevNeon.Models.DataAPICreateRequest",
+            "fields": {
+              "auth_provider": "neon_auth",
+              "jwks_url": "https://example.com",
+              "provider_name": "Example Name",
+              "jwt_audience": "jwt_audience",
+              "add_default_grants": false,
+              "skip_auth_schema": false,
+              "settings": {
+                "$model": "OctridevNeon.Models.DataAPISettings",
+                "fields": {
+                  "db_aggregates_enabled": true,
+                  "db_anon_role": "anonymous",
+                  "db_extra_search_path": "db_extra_search_path",
+                  "db_max_rows": 1,
+                  "db_schemas": [
+                    "db_schemas"
+                  ],
+                  "jwt_role_claim_key": ".role",
+                  "jwt_cache_max_lifetime": 1,
+                  "openapi_mode": "disabled",
+                  "server_cors_allowed_origins": "server_cors_allowed_origins",
+                  "server_timing_enabled": false
+                }
+              }
             }
           }
         ],
@@ -3280,9 +3478,15 @@
         "arguments": [
           "a",
           {
-            "endpoint": {
-              "branch_id": "br-floral-mountain-251143",
-              "type": "read_write"
+            "$model": "OctridevNeon.Models.EndpointCreateRequest",
+            "fields": {
+              "endpoint": {
+                "$model": "OctridevNeon.Models.EndpointCreateRequest.Endpoint",
+                "fields": {
+                  "branch_id": "br-floral-mountain-251143",
+                  "type": "read_write"
+                }
+              }
             }
           }
         ],
@@ -3332,9 +3536,15 @@
         "arguments": [
           "a",
           {
-            "endpoint": {
-              "branch_id": "br-floral-mountain-251143",
-              "type": "read_write"
+            "$model": "OctridevNeon.Models.EndpointCreateRequest",
+            "fields": {
+              "endpoint": {
+                "$model": "OctridevNeon.Models.EndpointCreateRequest.Endpoint",
+                "fields": {
+                  "branch_id": "br-floral-mountain-251143",
+                  "type": "read_write"
+                }
+              }
             }
           }
         ],
@@ -3402,9 +3612,12 @@
           "a",
           "a",
           {
-            "zip": "ZXhhbXBsZQ==",
-            "runtime": "nodejs24",
-            "environment": "environment"
+            "$model": "OctridevNeon.Models.FunctionDeployRequest",
+            "fields": {
+              "zip": "ZXhhbXBsZQ==",
+              "runtime": "nodejs24",
+              "environment": "environment"
+            }
           }
         ],
         "options": {}
@@ -3464,9 +3677,12 @@
           "a",
           "a",
           {
-            "zip": "ZXhhbXBsZQ==",
-            "runtime": "nodejs24",
-            "environment": "environment"
+            "$model": "OctridevNeon.Models.FunctionDeployRequest",
+            "fields": {
+              "zip": "ZXhhbXBsZQ==",
+              "runtime": "nodejs24",
+              "environment": "environment"
+            }
           }
         ],
         "options": {}
@@ -3665,12 +3881,18 @@
         "arguments": [
           "a",
           {
-            "invitations": [
-              {
-                "email": "invited-user@email.com",
-                "role": "member"
-              }
-            ]
+            "$model": "OctridevNeon.Models.OrganizationInvitesCreateRequest",
+            "fields": {
+              "invitations": [
+                {
+                  "$model": "OctridevNeon.Models.OrganizationInviteCreateRequest",
+                  "fields": {
+                    "email": "invited-user@email.com",
+                    "role": "member"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -3721,12 +3943,18 @@
         "arguments": [
           "a",
           {
-            "invitations": [
-              {
-                "email": "invited-user@email.com",
-                "role": "member"
-              }
-            ]
+            "$model": "OctridevNeon.Models.OrganizationInvitesCreateRequest",
+            "fields": {
+              "invitations": [
+                {
+                  "$model": "OctridevNeon.Models.OrganizationInviteCreateRequest",
+                  "fields": {
+                    "email": "invited-user@email.com",
+                    "role": "member"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -3775,7 +4003,10 @@
         "arguments": [
           "a",
           {
-            "key_name": "orgkey"
+            "$model": "OctridevNeon.Models.OrgApiKeyCreateRequest",
+            "fields": {
+              "key_name": "orgkey"
+            }
           }
         ],
         "options": {}
@@ -3823,7 +4054,10 @@
         "arguments": [
           "a",
           {
-            "key_name": "orgkey"
+            "$model": "OctridevNeon.Models.OrgApiKeyCreateRequest",
+            "fields": {
+              "key_name": "orgkey"
+            }
           }
         ],
         "options": {}
@@ -3988,8 +4222,14 @@
         "itemPath": null,
         "arguments": [
           {
-            "project": {
-              "name": "myproject"
+            "$model": "OctridevNeon.Models.ProjectCreateRequest",
+            "fields": {
+              "project": {
+                "$model": "OctridevNeon.Models.ProjectCreateRequest.Project",
+                "fields": {
+                  "name": "myproject"
+                }
+              }
             }
           }
         ],
@@ -4034,8 +4274,14 @@
         "itemPath": null,
         "arguments": [
           {
-            "project": {
-              "name": "myproject"
+            "$model": "OctridevNeon.Models.ProjectCreateRequest",
+            "fields": {
+              "project": {
+                "$model": "OctridevNeon.Models.ProjectCreateRequest.Project",
+                "fields": {
+                  "name": "myproject"
+                }
+              }
             }
           }
         ],
@@ -4082,7 +4328,10 @@
         "arguments": [
           "a",
           {
-            "ttl_seconds": 86400
+            "$model": "OctridevNeon.Models.CreateProjectTransferRequestRequest",
+            "fields": {
+              "ttl_seconds": 86400
+            }
           }
         ],
         "options": {}
@@ -4128,7 +4377,10 @@
         "arguments": [
           "a",
           {
-            "ttl_seconds": 86400
+            "$model": "OctridevNeon.Models.CreateProjectTransferRequestRequest",
+            "fields": {
+              "ttl_seconds": 86400
+            }
           }
         ],
         "options": {}
@@ -4320,12 +4572,18 @@
         "arguments": [
           "a",
           {
-            "auth_provider": "mock",
-            "domains": [
-              {
-                "domain": "https://example.com"
-              }
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "domains": [
+                {
+                  "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistItem",
+                  "fields": {
+                    "domain": "https://example.com"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -4378,12 +4636,18 @@
         "arguments": [
           "a",
           {
-            "auth_provider": "mock",
-            "domains": [
-              {
-                "domain": "https://example.com"
-              }
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "domains": [
+                {
+                  "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistItem",
+                  "fields": {
+                    "domain": "https://example.com"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -4428,7 +4692,10 @@
           "a",
           "mock",
           {
-            "delete_data": false
+            "$model": "OctridevNeon.Models.DeleteAuthLegacyIntegrationRequest",
+            "fields": {
+              "delete_data": false
+            }
           }
         ],
         "options": {}
@@ -4478,7 +4745,10 @@
           "a",
           "mock",
           {
-            "delete_data": false
+            "$model": "OctridevNeon.Models.DeleteAuthLegacyIntegrationRequest",
+            "fields": {
+              "delete_data": false
+            }
           }
         ],
         "options": {}
@@ -4878,12 +5148,18 @@
           "a",
           "a",
           {
-            "auth_provider": "mock",
-            "domains": [
-              {
-                "domain": "https://example.com"
-              }
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "domains": [
+                {
+                  "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistItem",
+                  "fields": {
+                    "domain": "https://example.com"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -4940,12 +5216,18 @@
           "a",
           "a",
           {
-            "auth_provider": "mock",
-            "domains": [
-              {
-                "domain": "https://example.com"
-              }
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistRequest",
+            "fields": {
+              "auth_provider": "mock",
+              "domains": [
+                {
+                  "$model": "OctridevNeon.Models.NeonAuthDeleteDomainFromRedirectURIWhitelistItem",
+                  "fields": {
+                    "domain": "https://example.com"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -6781,7 +7063,10 @@
           "a",
           "a",
           {
-            "delete_data": false
+            "$model": "OctridevNeon.Models.DisableAuthRequest",
+            "fields": {
+              "delete_data": false
+            }
           }
         ],
         "options": {}
@@ -6831,7 +7116,10 @@
           "a",
           "a",
           {
-            "delete_data": false
+            "$model": "OctridevNeon.Models.DisableAuthRequest",
+            "fields": {
+              "delete_data": false
+            }
           }
         ],
         "options": {}
@@ -6961,9 +7249,12 @@
           "a",
           "a",
           {
-            "allowed_origins": [
-              "*"
-            ]
+            "$model": "OctridevNeon.Models.RealtimeOptions",
+            "fields": {
+              "allowed_origins": [
+                "*"
+              ]
+            }
           }
         ],
         "options": {}
@@ -7015,9 +7306,12 @@
           "a",
           "a",
           {
-            "allowed_origins": [
-              "*"
-            ]
+            "$model": "OctridevNeon.Models.RealtimeOptions",
+            "fields": {
+              "allowed_origins": [
+                "*"
+              ]
+            }
           }
         ],
         "options": {}
@@ -7077,7 +7371,10 @@
           "a",
           "a",
           {
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.FinalizeRestoreBranchRequest",
+            "fields": {
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -7127,7 +7424,10 @@
           "a",
           "a",
           {
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.FinalizeRestoreBranchRequest",
+            "fields": {
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -11761,7 +12061,10 @@
         "arguments": [
           "a",
           {
-            "email": "user@example.com"
+            "$model": "OctridevNeon.Models.GrantPermissionToProjectRequest",
+            "fields": {
+              "email": "user@example.com"
+            }
           }
         ],
         "options": {}
@@ -11807,7 +12110,10 @@
         "arguments": [
           "a",
           {
-            "email": "user@example.com"
+            "$model": "OctridevNeon.Models.GrantPermissionToProjectRequest",
+            "fields": {
+              "email": "user@example.com"
+            }
           }
         ],
         "options": {}
@@ -15375,9 +15681,12 @@
           "Example Name",
           "x",
           {
-            "operation": "upload",
-            "content_type": "content_type",
-            "expires_in_seconds": 900
+            "$model": "OctridevNeon.Models.PresignRequest",
+            "fields": {
+              "operation": "upload",
+              "content_type": "content_type",
+              "expires_in_seconds": 900
+            }
           }
         ],
         "options": {}
@@ -15441,9 +15750,12 @@
           "Example Name",
           "x",
           {
-            "operation": "upload",
-            "content_type": "content_type",
-            "expires_in_seconds": 900
+            "$model": "OctridevNeon.Models.PresignRequest",
+            "fields": {
+              "operation": "upload",
+              "content_type": "content_type",
+              "expires_in_seconds": 900
+            }
           }
         ],
         "options": {}
@@ -15545,20 +15857,23 @@
           "a",
           "a",
           {
-            "since": "1h",
-            "start_time": "2024-01-01T00:00:00Z",
-            "end_time": "2024-01-01T00:00:00Z",
-            "limit": 100,
-            "cursor": "cursor",
-            "sort_order": "desc",
-            "source": "function",
-            "service_name": "Example Name",
-            "scope_name": "Example Name",
-            "minimum_severity": "trace",
-            "severity_text": "x",
-            "body_contains": "x",
-            "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-            "logql": "{entity_type=\"function\"} |~ \"(?i)timeout\""
+            "$model": "OctridevNeon.Models.ProjectBranchLogsQueryRequest",
+            "fields": {
+              "since": "1h",
+              "start_time": "2024-01-01T00:00:00Z",
+              "end_time": "2024-01-01T00:00:00Z",
+              "limit": 100,
+              "cursor": "cursor",
+              "sort_order": "desc",
+              "source": "function",
+              "service_name": "Example Name",
+              "scope_name": "Example Name",
+              "minimum_severity": "trace",
+              "severity_text": "x",
+              "body_contains": "x",
+              "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "logql": "{entity_type=\"function\"} |~ \"(?i)timeout\""
+            }
           }
         ],
         "options": {}
@@ -15647,20 +15962,23 @@
           "a",
           "a",
           {
-            "since": "1h",
-            "start_time": "2024-01-01T00:00:00Z",
-            "end_time": "2024-01-01T00:00:00Z",
-            "limit": 100,
-            "cursor": "cursor",
-            "sort_order": "desc",
-            "source": "function",
-            "service_name": "Example Name",
-            "scope_name": "Example Name",
-            "minimum_severity": "trace",
-            "severity_text": "x",
-            "body_contains": "x",
-            "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-            "logql": "{entity_type=\"function\"} |~ \"(?i)timeout\""
+            "$model": "OctridevNeon.Models.ProjectBranchLogsQueryRequest",
+            "fields": {
+              "since": "1h",
+              "start_time": "2024-01-01T00:00:00Z",
+              "end_time": "2024-01-01T00:00:00Z",
+              "limit": 100,
+              "cursor": "cursor",
+              "sort_order": "desc",
+              "source": "function",
+              "service_name": "Example Name",
+              "scope_name": "Example Name",
+              "minimum_severity": "trace",
+              "severity_text": "x",
+              "body_contains": "x",
+              "trace_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "logql": "{entity_type=\"function\"} |~ \"(?i)timeout\""
+            }
           }
         ],
         "options": {}
@@ -15850,9 +16168,12 @@
           "a",
           "a",
           {
-            "domain": "xxx",
-            "entity_type": "function",
-            "entity_id": "entity-1"
+            "$model": "OctridevNeon.Models.CustomDomainRegisterRequest",
+            "fields": {
+              "domain": "xxx",
+              "entity_type": "function",
+              "entity_id": "entity-1"
+            }
           }
         ],
         "options": {}
@@ -15908,9 +16229,12 @@
           "a",
           "a",
           {
-            "domain": "xxx",
-            "entity_type": "function",
-            "entity_id": "entity-1"
+            "$model": "OctridevNeon.Models.CustomDomainRegisterRequest",
+            "fields": {
+              "domain": "xxx",
+              "entity_type": "function",
+              "entity_id": "entity-1"
+            }
           }
         ],
         "options": {}
@@ -16449,10 +16773,13 @@
           "a",
           "a",
           {
-            "source_branch_id": "a",
-            "source_lsn": "source_lsn",
-            "source_timestamp": "2024-02-26T12:00:00Z",
-            "preserve_under_name": "Example Name"
+            "$model": "OctridevNeon.Models.BranchRestoreRequest",
+            "fields": {
+              "source_branch_id": "a",
+              "source_lsn": "source_lsn",
+              "source_timestamp": "2024-02-26T12:00:00Z",
+              "preserve_under_name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -16511,10 +16838,13 @@
           "a",
           "a",
           {
-            "source_branch_id": "a",
-            "source_lsn": "source_lsn",
-            "source_timestamp": "2024-02-26T12:00:00Z",
-            "preserve_under_name": "Example Name"
+            "$model": "OctridevNeon.Models.BranchRestoreRequest",
+            "fields": {
+              "source_branch_id": "a",
+              "source_lsn": "source_lsn",
+              "source_timestamp": "2024-02-26T12:00:00Z",
+              "preserve_under_name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -16631,9 +16961,12 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "target_branch_id": "target_branch-1",
-            "finalize_restore": false
+            "$model": "OctridevNeon.Models.RestoreSnapshotRequest",
+            "fields": {
+              "name": "Example Name",
+              "target_branch_id": "target_branch-1",
+              "finalize_restore": false
+            }
           }
         ],
         "options": {
@@ -16694,9 +17027,12 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "target_branch_id": "target_branch-1",
-            "finalize_restore": false
+            "$model": "OctridevNeon.Models.RestoreSnapshotRequest",
+            "fields": {
+              "name": "Example Name",
+              "target_branch_id": "target_branch-1",
+              "finalize_restore": false
+            }
           }
         ],
         "options": {
@@ -17475,7 +17811,10 @@
           "a",
           "a",
           {
-            "recipient_email": "user@example.com"
+            "$model": "OctridevNeon.Models.SendNeonAuthEmailProviderTestRequest",
+            "fields": {
+              "recipient_email": "user@example.com"
+            }
           }
         ],
         "options": {}
@@ -17525,7 +17864,10 @@
           "a",
           "a",
           {
-            "recipient_email": "user@example.com"
+            "$model": "OctridevNeon.Models.SendNeonAuthEmailProviderTestRequest",
+            "fields": {
+              "recipient_email": "user@example.com"
+            }
           }
         ],
         "options": {}
@@ -17591,13 +17933,16 @@
           "a",
           "a",
           {
-            "host": "host",
-            "port": 1,
-            "username": "Example Name",
-            "password": "password",
-            "sender_email": "user@example.com",
-            "sender_name": "Example Name",
-            "recipient_email": "user@example.com"
+            "$model": "OctridevNeon.Models.SendNeonAuthTestEmailRequest",
+            "fields": {
+              "host": "host",
+              "port": 1,
+              "username": "Example Name",
+              "password": "password",
+              "sender_email": "user@example.com",
+              "sender_name": "Example Name",
+              "recipient_email": "user@example.com"
+            }
           }
         ],
         "options": {}
@@ -17665,13 +18010,16 @@
           "a",
           "a",
           {
-            "host": "host",
-            "port": 1,
-            "username": "Example Name",
-            "password": "password",
-            "sender_email": "user@example.com",
-            "sender_name": "Example Name",
-            "recipient_email": "user@example.com"
+            "$model": "OctridevNeon.Models.SendNeonAuthTestEmailRequest",
+            "fields": {
+              "host": "host",
+              "port": 1,
+              "username": "Example Name",
+              "password": "password",
+              "sender_email": "user@example.com",
+              "sender_name": "Example Name",
+              "recipient_email": "user@example.com"
+            }
           }
         ],
         "options": {}
@@ -17819,7 +18167,10 @@
         "arguments": [
           "a",
           {
-            "spending_limit_cents": 1
+            "$model": "OctridevNeon.Models.SpendingLimitUpdateRequest",
+            "fields": {
+              "spending_limit_cents": 1
+            }
           }
         ],
         "options": {}
@@ -17865,7 +18216,10 @@
         "arguments": [
           "a",
           {
-            "spending_limit_cents": 1
+            "$model": "OctridevNeon.Models.SpendingLimitUpdateRequest",
+            "fields": {
+              "spending_limit_cents": 1
+            }
           }
         ],
         "options": {}
@@ -17926,7 +18280,10 @@
           "a",
           "00000000-0000-4000-8000-000000000000",
           {
-            "role": "viewer"
+            "$model": "OctridevNeon.Models.SetProjectMemberRoleRequest",
+            "fields": {
+              "role": "viewer"
+            }
           }
         ],
         "options": {
@@ -17981,7 +18338,10 @@
           "a",
           "00000000-0000-4000-8000-000000000000",
           {
-            "role": "viewer"
+            "$model": "OctridevNeon.Models.SetProjectMemberRoleRequest",
+            "fields": {
+              "role": "viewer"
+            }
           }
         ],
         "options": {
@@ -18036,15 +18396,21 @@
           "a",
           "a",
           {
-            "schedule": [
-              {
-                "frequency": "daily",
-                "hour": 0,
-                "day": 1,
-                "month": 1,
-                "retention_seconds": 3024000
-              }
-            ]
+            "$model": "OctridevNeon.Models.BackupSchedule",
+            "fields": {
+              "schedule": [
+                {
+                  "$model": "OctridevNeon.Models.BackupScheduleItem",
+                  "fields": {
+                    "frequency": "daily",
+                    "hour": 0,
+                    "day": 1,
+                    "month": 1,
+                    "retention_seconds": 3024000
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -18102,15 +18468,21 @@
           "a",
           "a",
           {
-            "schedule": [
-              {
-                "frequency": "daily",
-                "hour": 0,
-                "day": 1,
-                "month": 1,
-                "retention_seconds": 3024000
-              }
-            ]
+            "$model": "OctridevNeon.Models.BackupSchedule",
+            "fields": {
+              "schedule": [
+                {
+                  "$model": "OctridevNeon.Models.BackupScheduleItem",
+                  "fields": {
+                    "frequency": "daily",
+                    "hour": 0,
+                    "day": 1,
+                    "month": 1,
+                    "retention_seconds": 3024000
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -18494,8 +18866,11 @@
         "itemPath": null,
         "arguments": [
           {
-            "project_id": "a",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthTransferAuthProviderProjectRequest",
+            "fields": {
+              "project_id": "a",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -18540,8 +18915,11 @@
         "itemPath": null,
         "arguments": [
           {
-            "project_id": "a",
-            "auth_provider": "mock"
+            "$model": "OctridevNeon.Models.NeonAuthTransferAuthProviderProjectRequest",
+            "fields": {
+              "project_id": "a",
+              "auth_provider": "mock"
+            }
           }
         ],
         "options": {}
@@ -18587,10 +18965,13 @@
         "arguments": [
           "a",
           {
-            "destination_org_id": "a",
-            "project_ids": [
-              "a"
-            ]
+            "$model": "OctridevNeon.Models.TransferProjectsToOrganizationRequest",
+            "fields": {
+              "destination_org_id": "a",
+              "project_ids": [
+                "a"
+              ]
+            }
           }
         ],
         "options": {}
@@ -18650,10 +19031,13 @@
         "arguments": [
           "a",
           {
-            "destination_org_id": "a",
-            "project_ids": [
-              "a"
-            ]
+            "$model": "OctridevNeon.Models.TransferProjectsToOrganizationRequest",
+            "fields": {
+              "destination_org_id": "a",
+              "project_ids": [
+                "a"
+              ]
+            }
           }
         ],
         "options": {}
@@ -18695,10 +19079,13 @@
         "itemPath": null,
         "arguments": [
           {
-            "destination_org_id": "a",
-            "project_ids": [
-              "a"
-            ]
+            "$model": "OctridevNeon.Models.TransferProjectsToOrganizationRequest",
+            "fields": {
+              "destination_org_id": "a",
+              "project_ids": [
+                "a"
+              ]
+            }
           }
         ],
         "options": {}
@@ -18754,10 +19141,13 @@
         "itemPath": null,
         "arguments": [
           {
-            "destination_org_id": "a",
-            "project_ids": [
-              "a"
-            ]
+            "$model": "OctridevNeon.Models.TransferProjectsToOrganizationRequest",
+            "fields": {
+              "destination_org_id": "a",
+              "project_ids": [
+                "a"
+              ]
+            }
           }
         ],
         "options": {}
@@ -18804,7 +19194,10 @@
           "a",
           "a",
           {
-            "allow_localhost": false
+            "$model": "OctridevNeon.Models.UpdateNeonAuthAllowLocalhostRequest",
+            "fields": {
+              "allow_localhost": false
+            }
           }
         ],
         "options": {}
@@ -18854,7 +19247,10 @@
           "a",
           "a",
           {
-            "allow_localhost": false
+            "$model": "OctridevNeon.Models.UpdateNeonAuthAllowLocalhostRequest",
+            "fields": {
+              "allow_localhost": false
+            }
           }
         ],
         "options": {}
@@ -18901,7 +19297,10 @@
           "a",
           "a",
           {
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonAuthConfigUpdate",
+            "fields": {
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -18951,7 +19350,10 @@
           "a",
           "a",
           {
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonAuthConfigUpdate",
+            "fields": {
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -19022,13 +19424,16 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "email_verification_method": "link",
-            "require_email_verification": false,
-            "auto_sign_in_after_verification": false,
-            "send_verification_email_on_sign_up": false,
-            "send_verification_email_on_sign_in": false,
-            "disable_sign_up": false
+            "$model": "OctridevNeon.Models.NeonAuthEmailAndPasswordConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "email_verification_method": "link",
+              "require_email_verification": false,
+              "auto_sign_in_after_verification": false,
+              "send_verification_email_on_sign_up": false,
+              "send_verification_email_on_sign_in": false,
+              "disable_sign_up": false
+            }
           }
         ],
         "options": {}
@@ -19096,13 +19501,16 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "email_verification_method": "link",
-            "require_email_verification": false,
-            "auto_sign_in_after_verification": false,
-            "send_verification_email_on_sign_up": false,
-            "send_verification_email_on_sign_in": false,
-            "disable_sign_up": false
+            "$model": "OctridevNeon.Models.NeonAuthEmailAndPasswordConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "email_verification_method": "link",
+              "require_email_verification": false,
+              "auto_sign_in_after_verification": false,
+              "send_verification_email_on_sign_up": false,
+              "send_verification_email_on_sign_in": false,
+              "disable_sign_up": false
+            }
           }
         ],
         "options": {}
@@ -19412,9 +19820,12 @@
           "a",
           "google",
           {
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthUpdateOAuthProviderRequest",
+            "fields": {
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -19470,9 +19881,12 @@
           "a",
           "google",
           {
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthUpdateOAuthProviderRequest",
+            "fields": {
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -19527,9 +19941,12 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "expires_in": 5,
-            "disable_sign_up": false
+            "$model": "OctridevNeon.Models.NeonAuthMagicLinkConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "expires_in": 5,
+              "disable_sign_up": false
+            }
           }
         ],
         "options": {}
@@ -19585,9 +20002,12 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "expires_in": 5,
-            "disable_sign_up": false
+            "$model": "OctridevNeon.Models.NeonAuthMagicLinkConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "expires_in": 5,
+              "disable_sign_up": false
+            }
           }
         ],
         "options": {}
@@ -19665,15 +20085,18 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "redirect_uris": [
-              "https://example.com"
-            ],
-            "skip_consent": false,
-            "disabled": false,
-            "resources": [
-              "resources"
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthOAuthClientUpdateRequest",
+            "fields": {
+              "name": "Example Name",
+              "redirect_uris": [
+                "https://example.com"
+              ],
+              "skip_consent": false,
+              "disabled": false,
+              "resources": [
+                "resources"
+              ]
+            }
           }
         ],
         "options": {}
@@ -19743,15 +20166,18 @@
           "a",
           "a",
           {
-            "name": "Example Name",
-            "redirect_uris": [
-              "https://example.com"
-            ],
-            "skip_consent": false,
-            "disabled": false,
-            "resources": [
-              "resources"
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthOAuthClientUpdateRequest",
+            "fields": {
+              "name": "Example Name",
+              "redirect_uris": [
+                "https://example.com"
+              ],
+              "skip_consent": false,
+              "disabled": false,
+              "resources": [
+                "resources"
+              ]
+            }
           }
         ],
         "options": {}
@@ -19811,9 +20237,12 @@
           "a",
           "google",
           {
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthUpdateOAuthProviderRequest",
+            "fields": {
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -19873,9 +20302,12 @@
           "a",
           "google",
           {
-            "client_id": "client-1",
-            "client_secret": "client_secret",
-            "microsoft_tenant_id": "microsoft_tenant-1"
+            "$model": "OctridevNeon.Models.NeonAuthUpdateOAuthProviderRequest",
+            "fields": {
+              "client_id": "client-1",
+              "client_secret": "client_secret",
+              "microsoft_tenant_id": "microsoft_tenant-1"
+            }
           }
         ],
         "options": {}
@@ -19952,18 +20384,27 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "login_page": "login_page",
-            "consent_page": "consent_page",
-            "mcp": {
-              "resource": "resource",
-              "dynamic_registration": false
-            },
-            "resources": [
-              {
-                "identifier": "identifier"
-              }
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthOAuthProviderConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "login_page": "login_page",
+              "consent_page": "consent_page",
+              "mcp": {
+                "$model": "OctridevNeon.Models.NeonAuthOAuthProviderMcpUpdate",
+                "fields": {
+                  "resource": "resource",
+                  "dynamic_registration": false
+                }
+              },
+              "resources": [
+                {
+                  "$model": "OctridevNeon.Models.NeonAuthOAuthProviderResource",
+                  "fields": {
+                    "identifier": "identifier"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -20032,18 +20473,27 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "login_page": "login_page",
-            "consent_page": "consent_page",
-            "mcp": {
-              "resource": "resource",
-              "dynamic_registration": false
-            },
-            "resources": [
-              {
-                "identifier": "identifier"
-              }
-            ]
+            "$model": "OctridevNeon.Models.NeonAuthOAuthProviderConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "login_page": "login_page",
+              "consent_page": "consent_page",
+              "mcp": {
+                "$model": "OctridevNeon.Models.NeonAuthOAuthProviderMcpUpdate",
+                "fields": {
+                  "resource": "resource",
+                  "dynamic_registration": false
+                }
+              },
+              "resources": [
+                {
+                  "$model": "OctridevNeon.Models.NeonAuthOAuthProviderResource",
+                  "fields": {
+                    "identifier": "identifier"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -20106,11 +20556,14 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "organization_limit": 1,
-            "membership_limit": 1,
-            "creator_role": "admin",
-            "send_invitation_email": false
+            "$model": "OctridevNeon.Models.NeonAuthOrganizationConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "organization_limit": 1,
+              "membership_limit": 1,
+              "creator_role": "admin",
+              "send_invitation_email": false
+            }
           }
         ],
         "options": {}
@@ -20172,11 +20625,14 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "organization_limit": 1,
-            "membership_limit": 1,
-            "creator_role": "admin",
-            "send_invitation_email": false
+            "$model": "OctridevNeon.Models.NeonAuthOrganizationConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "organization_limit": 1,
+              "membership_limit": 1,
+              "creator_role": "admin",
+              "send_invitation_email": false
+            }
           }
         ],
         "options": {}
@@ -20227,8 +20683,11 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "otp_expires_in": 60
+            "$model": "OctridevNeon.Models.NeonAuthPhoneNumberConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "otp_expires_in": 60
+            }
           }
         ],
         "options": {}
@@ -20281,8 +20740,11 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "otp_expires_in": 60
+            "$model": "OctridevNeon.Models.NeonAuthPhoneNumberConfigUpdate",
+            "fields": {
+              "enabled": false,
+              "otp_expires_in": 60
+            }
           }
         ],
         "options": {}
@@ -20335,9 +20797,12 @@
           "a",
           "auth_user-1",
           {
-            "roles": [
-              "admin"
-            ]
+            "$model": "OctridevNeon.Models.UpdateNeonAuthUserRoleRequest",
+            "fields": {
+              "roles": [
+                "admin"
+              ]
+            }
           }
         ],
         "options": {}
@@ -20393,9 +20858,12 @@
           "a",
           "auth_user-1",
           {
-            "roles": [
-              "admin"
-            ]
+            "$model": "OctridevNeon.Models.UpdateNeonAuthUserRoleRequest",
+            "fields": {
+              "roles": [
+                "admin"
+              ]
+            }
           }
         ],
         "options": {}
@@ -20458,12 +20926,15 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "webhook_url": "https://example.com",
-            "enabled_events": [
-              "user.before_create"
-            ],
-            "timeout_seconds": 5
+            "$model": "OctridevNeon.Models.NeonAuthWebhookConfig",
+            "fields": {
+              "enabled": false,
+              "webhook_url": "https://example.com",
+              "enabled_events": [
+                "user.before_create"
+              ],
+              "timeout_seconds": 5
+            }
           }
         ],
         "options": {}
@@ -20524,12 +20995,15 @@
           "a",
           "a",
           {
-            "enabled": false,
-            "webhook_url": "https://example.com",
-            "enabled_events": [
-              "user.before_create"
-            ],
-            "timeout_seconds": 5
+            "$model": "OctridevNeon.Models.NeonAuthWebhookConfig",
+            "fields": {
+              "enabled": false,
+              "webhook_url": "https://example.com",
+              "enabled_events": [
+                "user.before_create"
+              ],
+              "timeout_seconds": 5
+            }
           }
         ],
         "options": {}
@@ -20598,8 +21072,14 @@
           "a",
           "a",
           {
-            "branch": {
-              "name": "mybranch"
+            "$model": "OctridevNeon.Models.BranchUpdateRequest",
+            "fields": {
+              "branch": {
+                "$model": "OctridevNeon.Models.BranchUpdateRequest.Branch",
+                "fields": {
+                  "name": "mybranch"
+                }
+              }
             }
           }
         ],
@@ -20652,8 +21132,14 @@
           "a",
           "a",
           {
-            "branch": {
-              "name": "mybranch"
+            "$model": "OctridevNeon.Models.BranchUpdateRequest",
+            "fields": {
+              "branch": {
+                "$model": "OctridevNeon.Models.BranchUpdateRequest.Branch",
+                "fields": {
+                  "name": "mybranch"
+                }
+              }
             }
           }
         ],
@@ -20741,9 +21227,15 @@
           "a",
           "Example Name",
           {
-            "database": {
-              "name": "mydb",
-              "owner_name": "sally"
+            "$model": "OctridevNeon.Models.DatabaseUpdateRequest",
+            "fields": {
+              "database": {
+                "$model": "OctridevNeon.Models.DatabaseUpdateRequest.Database",
+                "fields": {
+                  "name": "mydb",
+                  "owner_name": "sally"
+                }
+              }
             }
           }
         ],
@@ -20801,9 +21293,15 @@
           "a",
           "Example Name",
           {
-            "database": {
-              "name": "mydb",
-              "owner_name": "sally"
+            "$model": "OctridevNeon.Models.DatabaseUpdateRequest",
+            "fields": {
+              "database": {
+                "$model": "OctridevNeon.Models.DatabaseUpdateRequest.Database",
+                "fields": {
+                  "name": "mydb",
+                  "owner_name": "sally"
+                }
+              }
             }
           }
         ],
@@ -20866,19 +21364,25 @@
           "a",
           "Example Name",
           {
-            "settings": {
-              "db_aggregates_enabled": true,
-              "db_anon_role": "anonymous",
-              "db_extra_search_path": "db_extra_search_path",
-              "db_max_rows": 1,
-              "db_schemas": [
-                "db_schemas"
-              ],
-              "jwt_role_claim_key": ".role",
-              "jwt_cache_max_lifetime": 1,
-              "openapi_mode": "disabled",
-              "server_cors_allowed_origins": "server_cors_allowed_origins",
-              "server_timing_enabled": false
+            "$model": "OctridevNeon.Models.DataAPIUpdateRequest",
+            "fields": {
+              "settings": {
+                "$model": "OctridevNeon.Models.DataAPISettings",
+                "fields": {
+                  "db_aggregates_enabled": true,
+                  "db_anon_role": "anonymous",
+                  "db_extra_search_path": "db_extra_search_path",
+                  "db_max_rows": 1,
+                  "db_schemas": [
+                    "db_schemas"
+                  ],
+                  "jwt_role_claim_key": ".role",
+                  "jwt_cache_max_lifetime": 1,
+                  "openapi_mode": "disabled",
+                  "server_cors_allowed_origins": "server_cors_allowed_origins",
+                  "server_timing_enabled": false
+                }
+              }
             }
           }
         ],
@@ -20946,19 +21450,25 @@
           "a",
           "Example Name",
           {
-            "settings": {
-              "db_aggregates_enabled": true,
-              "db_anon_role": "anonymous",
-              "db_extra_search_path": "db_extra_search_path",
-              "db_max_rows": 1,
-              "db_schemas": [
-                "db_schemas"
-              ],
-              "jwt_role_claim_key": ".role",
-              "jwt_cache_max_lifetime": 1,
-              "openapi_mode": "disabled",
-              "server_cors_allowed_origins": "server_cors_allowed_origins",
-              "server_timing_enabled": false
+            "$model": "OctridevNeon.Models.DataAPIUpdateRequest",
+            "fields": {
+              "settings": {
+                "$model": "OctridevNeon.Models.DataAPISettings",
+                "fields": {
+                  "db_aggregates_enabled": true,
+                  "db_anon_role": "anonymous",
+                  "db_extra_search_path": "db_extra_search_path",
+                  "db_max_rows": 1,
+                  "db_schemas": [
+                    "db_schemas"
+                  ],
+                  "jwt_role_claim_key": ".role",
+                  "jwt_cache_max_lifetime": 1,
+                  "openapi_mode": "disabled",
+                  "server_cors_allowed_origins": "server_cors_allowed_origins",
+                  "server_timing_enabled": false
+                }
+              }
             }
           }
         ],
@@ -21058,8 +21568,14 @@
           "a",
           "a",
           {
-            "endpoint": {
-              "suspend_timeout_seconds": 300
+            "$model": "OctridevNeon.Models.EndpointUpdateRequest",
+            "fields": {
+              "endpoint": {
+                "$model": "OctridevNeon.Models.EndpointUpdateRequest.Endpoint",
+                "fields": {
+                  "suspend_timeout_seconds": 300
+                }
+              }
             }
           }
         ],
@@ -21112,8 +21628,14 @@
           "a",
           "a",
           {
-            "endpoint": {
-              "suspend_timeout_seconds": 300
+            "$model": "OctridevNeon.Models.EndpointUpdateRequest",
+            "fields": {
+              "endpoint": {
+                "$model": "OctridevNeon.Models.EndpointUpdateRequest.Endpoint",
+                "fields": {
+                  "suspend_timeout_seconds": 300
+                }
+              }
             }
           }
         ],
@@ -21193,7 +21715,10 @@
           "a",
           "a",
           {
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonFunctionUpdateRequest",
+            "fields": {
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -21247,7 +21772,10 @@
           "a",
           "a",
           {
-            "name": "Example Name"
+            "$model": "OctridevNeon.Models.NeonFunctionUpdateRequest",
+            "fields": {
+              "name": "Example Name"
+            }
           }
         ],
         "options": {}
@@ -21460,15 +21988,21 @@
           "a",
           "a",
           {
-            "masking_rules": [
-              {
-                "database_name": "neondb",
-                "schema_name": "public",
-                "table_name": "users",
-                "column_name": "email",
-                "masking_function": "anon.fake_email()"
-              }
-            ]
+            "$model": "OctridevNeon.Models.MaskingRulesUpdateRequest",
+            "fields": {
+              "masking_rules": [
+                {
+                  "$model": "OctridevNeon.Models.MaskingRule",
+                  "fields": {
+                    "database_name": "neondb",
+                    "schema_name": "public",
+                    "table_name": "users",
+                    "column_name": "email",
+                    "masking_function": "anon.fake_email()"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -21526,15 +22060,21 @@
           "a",
           "a",
           {
-            "masking_rules": [
-              {
-                "database_name": "neondb",
-                "schema_name": "public",
-                "table_name": "users",
-                "column_name": "email",
-                "masking_function": "anon.fake_email()"
-              }
-            ]
+            "$model": "OctridevNeon.Models.MaskingRulesUpdateRequest",
+            "fields": {
+              "masking_rules": [
+                {
+                  "$model": "OctridevNeon.Models.MaskingRule",
+                  "fields": {
+                    "database_name": "neondb",
+                    "schema_name": "public",
+                    "table_name": "users",
+                    "column_name": "email",
+                    "masking_function": "anon.fake_email()"
+                  }
+                }
+              ]
+            }
           }
         ],
         "options": {}
@@ -21585,7 +22125,10 @@
           "a",
           "00000000-0000-4000-8000-000000000000",
           {
-            "role": "member"
+            "$model": "OctridevNeon.Models.OrganizationMemberUpdateRequest",
+            "fields": {
+              "role": "member"
+            }
           }
         ],
         "options": {}
@@ -21635,7 +22178,10 @@
           "a",
           "00000000-0000-4000-8000-000000000000",
           {
-            "role": "member"
+            "$model": "OctridevNeon.Models.OrganizationMemberUpdateRequest",
+            "fields": {
+              "role": "member"
+            }
           }
         ],
         "options": {}
@@ -21705,8 +22251,14 @@
         "arguments": [
           "a",
           {
-            "project": {
-              "name": "myproject"
+            "$model": "OctridevNeon.Models.ProjectUpdateRequest",
+            "fields": {
+              "project": {
+                "$model": "OctridevNeon.Models.ProjectUpdateRequest.Project",
+                "fields": {
+                  "name": "myproject"
+                }
+              }
             }
           }
         ],
@@ -21755,8 +22307,14 @@
         "arguments": [
           "a",
           {
-            "project": {
-              "name": "myproject"
+            "$model": "OctridevNeon.Models.ProjectUpdateRequest",
+            "fields": {
+              "project": {
+                "$model": "OctridevNeon.Models.ProjectUpdateRequest.Project",
+                "fields": {
+                  "name": "myproject"
+                }
+              }
             }
           }
         ],
@@ -21818,9 +22376,15 @@
           "a",
           "a",
           {
-            "snapshot": {
-              "name": "Example Name",
-              "expires_at": "2030-06-09T18:02:16Z"
+            "$model": "OctridevNeon.Models.SnapshotUpdateRequest",
+            "fields": {
+              "snapshot": {
+                "$model": "OctridevNeon.Models.SnapshotUpdateRequest.Snapshot",
+                "fields": {
+                  "name": "Example Name",
+                  "expires_at": "2030-06-09T18:02:16Z"
+                }
+              }
             }
           }
         ],
@@ -21874,9 +22438,15 @@
           "a",
           "a",
           {
-            "snapshot": {
-              "name": "Example Name",
-              "expires_at": "2030-06-09T18:02:16Z"
+            "$model": "OctridevNeon.Models.SnapshotUpdateRequest",
+            "fields": {
+              "snapshot": {
+                "$model": "OctridevNeon.Models.SnapshotUpdateRequest.Snapshot",
+                "fields": {
+                  "name": "Example Name",
+                  "expires_at": "2030-06-09T18:02:16Z"
+                }
+              }
             }
           }
         ],

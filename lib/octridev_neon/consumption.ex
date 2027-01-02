@@ -4,11 +4,14 @@
 defmodule OctridevNeon.Consumption do
   @moduledoc "These methods allow you to view consumption details for your Neon account."
 
-  alias OctridevNeon.{Client, Error}
+  alias OctridevNeon.{Client, Error, PageStream}
   alias OctridevNeon.Internal.Operation
 
   alias OctridevNeon.Models.{
     ConsumptionHistoryGranularity,
+    ConsumptionHistoryPerBranchV2,
+    ConsumptionHistoryPerProject,
+    ConsumptionHistoryPerProjectV2,
     GeneralError,
     GetConsumptionHistoryPerBranchV2Response,
     GetConsumptionHistoryPerProjectResponse,
@@ -138,6 +141,35 @@ defmodule OctridevNeon.Consumption do
     client |> get_history_per_project(from, to, granularity, opts) |> Error.unwrap!()
   end
 
+  @doc """
+  The items of `get_history_per_project/5` across every page, fetched as they
+  are read. Takes the same arguments, and raises an error where that function
+  returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Consumption.get_history_per_project_stream!(
+        ~U[2024-01-01 00:00:00Z],
+        ~U[2024-01-01 00:00:00Z],
+        :hourly
+      )
+      |> Enum.take(100)
+  """
+  @spec get_history_per_project_stream!(
+          Client.t(),
+          DateTime.t() | String.t(),
+          DateTime.t() | String.t(),
+          ConsumptionHistoryGranularity.t(),
+          get_history_per_project_options()
+        ) :: PageStream.t(ConsumptionHistoryPerProject.t())
+  def get_history_per_project_stream!(%Client{} = client, from, to, granularity, opts \\ []) do
+    PageStream.new(&get_history_per_project(client, from, to, granularity, &1), opts,
+      items: [:projects],
+      next: {:cursor, :cursor, [path: [:pagination, :cursor]]}
+    )
+  end
+
   @typedoc "Options of `get_history_per_project_v2/7`."
   @type get_history_per_project_v2_options :: [
           cursor: String.t(),
@@ -265,6 +297,39 @@ defmodule OctridevNeon.Consumption do
         ) :: GetConsumptionHistoryPerProjectV2Response.t()
   def get_history_per_project_v2!(%Client{} = client, from, to, granularity, org_id, metrics, opts \\ []) do
     client |> get_history_per_project_v2(from, to, granularity, org_id, metrics, opts) |> Error.unwrap!()
+  end
+
+  @doc """
+  The items of `get_history_per_project_v2/7` across every page, fetched as they
+  are read. Takes the same arguments, and raises an error where that function
+  returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Consumption.get_history_per_project_v2_stream!(
+        ~U[2024-01-01 00:00:00Z],
+        ~U[2024-01-01 00:00:00Z],
+        :hourly,
+        "a",
+        ["metrics"]
+      )
+      |> Enum.take(100)
+  """
+  @spec get_history_per_project_v2_stream!(
+          Client.t(),
+          DateTime.t() | String.t(),
+          DateTime.t() | String.t(),
+          ConsumptionHistoryGranularity.t(),
+          String.t(),
+          [String.t()],
+          get_history_per_project_v2_options()
+        ) :: PageStream.t(ConsumptionHistoryPerProjectV2.t())
+  def get_history_per_project_v2_stream!(%Client{} = client, from, to, granularity, org_id, metrics, opts \\ []) do
+    PageStream.new(&get_history_per_project_v2(client, from, to, granularity, org_id, metrics, &1), opts,
+      items: [:projects],
+      next: {:cursor, :cursor, [path: [:pagination, :cursor]]}
+    )
   end
 
   @typedoc "Options of `get_history_per_branch_v2/8`."
@@ -408,6 +473,50 @@ defmodule OctridevNeon.Consumption do
         ) :: GetConsumptionHistoryPerBranchV2Response.t()
   def get_history_per_branch_v2!(%Client{} = client, project_ids, from, to, granularity, org_id, metrics, opts \\ []) do
     client |> get_history_per_branch_v2(project_ids, from, to, granularity, org_id, metrics, opts) |> Error.unwrap!()
+  end
+
+  @doc """
+  The items of `get_history_per_branch_v2/8` across every page, fetched as they
+  are read. Takes the same arguments, and raises an error where that function
+  returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Consumption.get_history_per_branch_v2_stream!(
+        [""],
+        ~U[2024-01-01 00:00:00Z],
+        ~U[2024-01-01 00:00:00Z],
+        :hourly,
+        "a",
+        ["metrics"]
+      )
+      |> Enum.take(100)
+  """
+  @spec get_history_per_branch_v2_stream!(
+          Client.t(),
+          [String.t()],
+          DateTime.t() | String.t(),
+          DateTime.t() | String.t(),
+          ConsumptionHistoryGranularity.t(),
+          String.t(),
+          [String.t()],
+          get_history_per_branch_v2_options()
+        ) :: PageStream.t(ConsumptionHistoryPerBranchV2.t())
+  def get_history_per_branch_v2_stream!(
+        %Client{} = client,
+        project_ids,
+        from,
+        to,
+        granularity,
+        org_id,
+        metrics,
+        opts \\ []
+      ) do
+    PageStream.new(&get_history_per_branch_v2(client, project_ids, from, to, granularity, org_id, metrics, &1), opts,
+      items: [:branches],
+      next: {:cursor, :cursor, [path: [:pagination, :cursor]]}
+    )
   end
 
   defp error_types do

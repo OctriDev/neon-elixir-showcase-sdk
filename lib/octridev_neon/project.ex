@@ -7,7 +7,7 @@ defmodule OctridevNeon.Project do
   information, see [Manage projects](https://neon.com/docs/manage/projects).
   """
 
-  alias OctridevNeon.{Client, Error}
+  alias OctridevNeon.{Client, Error, PageStream}
   alias OctridevNeon.Internal.Operation
 
   alias OctridevNeon.Models.{
@@ -28,6 +28,8 @@ defmodule OctridevNeon.Project do
     ListSharedProjectsResponse,
     ProjectCreateRequest,
     ProjectJWKSResponse,
+    ProjectListItem,
+    ProjectMember,
     ProjectMemberRoleResponse,
     ProjectMembers,
     ProjectPermission,
@@ -161,6 +163,24 @@ defmodule OctridevNeon.Project do
   end
 
   @doc """
+  The items of `list/2` across every page, fetched as they are read. Takes the
+  same arguments, and raises an error where that function returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Project.list_stream!()
+      |> Enum.take(100)
+  """
+  @spec list_stream!(Client.t(), list_options()) :: PageStream.t(ProjectListItem.t())
+  def list_stream!(%Client{} = client, opts \\ []) do
+    PageStream.new(&list(client, &1), opts,
+      items: [:projects],
+      next: {:cursor, :cursor, [path: [:pagination, :cursor]]}
+    )
+  end
+
+  @doc """
   Creates a Neon project within an organization. If using a personal API key,
   include the `org_id` parameter to specify which organization to create the
   project in. If using an org API key, `org_id` is automatically inferred from
@@ -247,6 +267,24 @@ defmodule OctridevNeon.Project do
   @spec list_shared!(Client.t(), list_shared_options()) :: ListSharedProjectsResponse.t()
   def list_shared!(%Client{} = client, opts \\ []) do
     client |> list_shared(opts) |> Error.unwrap!()
+  end
+
+  @doc """
+  The items of `list_shared/2` across every page, fetched as they are read.
+  Takes the same arguments, and raises an error where that function returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Project.list_shared_stream!()
+      |> Enum.take(100)
+  """
+  @spec list_shared_stream!(Client.t(), list_shared_options()) :: PageStream.t(ProjectListItem.t())
+  def list_shared_stream!(%Client{} = client, opts \\ []) do
+    PageStream.new(&list_shared(client, &1), opts,
+      items: [:projects],
+      next: {:cursor, :cursor, [path: [:pagination, :cursor]]}
+    )
   end
 
   @doc """
@@ -500,6 +538,24 @@ defmodule OctridevNeon.Project do
   @spec list_members!(Client.t(), String.t(), list_members_options()) :: ProjectMembers.t()
   def list_members!(%Client{} = client, project_id, opts \\ []) do
     client |> list_members(project_id, opts) |> Error.unwrap!()
+  end
+
+  @doc """
+  The items of `list_members/3` across every page, fetched as they are read.
+  Takes the same arguments, and raises an error where that function returns one.
+
+  ## Example
+
+      client
+      |> OctridevNeon.Project.list_members_stream!("a")
+      |> Enum.take(100)
+  """
+  @spec list_members_stream!(Client.t(), String.t(), list_members_options()) :: PageStream.t(ProjectMember.t())
+  def list_members_stream!(%Client{} = client, project_id, opts \\ []) do
+    PageStream.new(&list_members(client, project_id, &1), opts,
+      items: [:project_members],
+      next: {:cursor, :cursor, [path: [:pagination, :next]]}
+    )
   end
 
   @typedoc "Options of `set_member_role/5`."

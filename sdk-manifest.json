@@ -19736,7 +19736,7 @@
               "name": "since",
               "required": false,
               "repeated": false,
-              "partKind": "json",
+              "partKind": "scalar",
               "contentType": null
             },
             {

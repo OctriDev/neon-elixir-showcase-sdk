@@ -4893,7 +4893,7 @@
           {
             "wireName": "since",
             "repeated": false,
-            "partKind": "json",
+            "partKind": "scalar",
             "contentType": null
           },
           {
