@@ -12,7 +12,6 @@ defmodule OctridevNeon.Buckets do
 
   alias OctridevNeon.Models.{
     BucketCreateRequest,
-    BucketObject,
     BucketObjectsDeletePrefixResponse,
     BucketObjectsListResponse,
     BucketResponse,
@@ -219,11 +218,11 @@ defmodule OctridevNeon.Buckets do
       |> Enum.take(100)
   """
   @spec list_objects_stream!(Client.t(), String.t(), String.t(), String.t(), list_objects_options()) ::
-          PageStream.t(BucketObject.t())
+          PageStream.t(String.t())
   def list_objects_stream!(%Client{} = client, project_id, branch_id, bucket_name, opts \\ []) do
     PageStream.new(&list_objects(client, project_id, branch_id, bucket_name, &1), opts,
-      items: [:objects],
-      next: {:cursor, :cursor, [path: [:next_cursor], has_more: [:is_truncated]]}
+      items: [:folders],
+      next: {:cursor, :cursor, [path: [:next_cursor]]}
     )
   end
 

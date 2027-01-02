@@ -8,7 +8,7 @@ defmodule OctridevNeon.PageStream do
   It is an enumerable, so it works with every function of `Enum` and `Stream`:
 
       client
-      |> OctridevNeon.Buckets.list_objects_stream!("a", "a", "Example Name")
+      |> OctridevNeon.Project.list_stream!()
       |> Stream.take(500)
       |> Enum.to_list()
 
@@ -54,7 +54,7 @@ defmodule OctridevNeon.PageStream do
   @doc """
   The pages themselves, for the metadata next to the items.
 
-      stream |> OctridevNeon.PageStream.pages() |> Enum.map(&length(&1.objects))
+      stream |> OctridevNeon.PageStream.pages() |> Enum.map(&length(&1.projects))
   """
   @spec pages(t()) :: Enumerable.t()
   def pages(%__MODULE__{} = stream) do

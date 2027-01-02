@@ -357,6 +357,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "query-serialization"
       ],
       "request": {
@@ -489,6 +490,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "query-serialization"
       ],
       "request": {
@@ -923,6 +925,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "path-serialization",
         "query-serialization"
       ],
@@ -1064,6 +1067,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "path-serialization",
         "query-serialization"
       ],
@@ -2390,6 +2394,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "path-serialization",
         "query-serialization"
       ],
@@ -3112,6 +3117,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "query-serialization"
       ],
       "request": {
@@ -3266,6 +3272,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "query-serialization"
       ],
       "request": {
@@ -3413,6 +3420,7 @@
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "query-serialization"
       ],
       "request": {
@@ -3623,6 +3631,107 @@
     },
     {
       "id": "behavior-47",
+      "operationId": "listOrganizationsMembers",
+      "kinds": [
+        "auth-application",
+        "error-response",
+        "json-response",
+        "pagination",
+        "path-serialization",
+        "query-serialization"
+      ],
+      "request": {
+        "method": "GET",
+        "pathTemplate": "/organizations/{org_id}/members",
+        "pathParameters": {
+          "org_id": "a"
+        },
+        "query": [
+          {
+            "name": "sort_by",
+            "style": "form",
+            "explode": true,
+            "value": "joined_at",
+            "serialized": "joined_at"
+          },
+          {
+            "name": "cursor",
+            "style": "form",
+            "explode": true,
+            "value": "cursor",
+            "serialized": "cursor"
+          },
+          {
+            "name": "sort_order",
+            "style": "form",
+            "explode": true,
+            "value": "desc",
+            "serialized": "desc"
+          },
+          {
+            "name": "limit",
+            "style": "form",
+            "explode": true,
+            "value": 1,
+            "serialized": "1"
+          }
+        ],
+        "headers": {},
+        "bodyKind": null,
+        "contentType": null,
+        "security": [
+          {
+            "BearerAuth": []
+          },
+          {
+            "CookieAuth": []
+          },
+          {
+            "TokenCookieAuth": []
+          }
+        ]
+      },
+      "expect": {
+        "method": "GET",
+        "path": "/organizations/a/members",
+        "query": "sort_by=joined_at&cursor=cursor&sort_order=desc&limit=1",
+        "url": "https://behavior.test/organizations/a/members?sort_by=joined_at&cursor=cursor&sort_order=desc&limit=1",
+        "headers": {},
+        "bodyText": null,
+        "multipartFields": null
+      },
+      "response": {
+        "kind": "json",
+        "status": 200,
+        "mediaType": "application/json",
+        "body": "{\"members\":[{\"member\":{\"id\":\"00000000-0000-4000-8000-000000000000\",\"user_id\":\"00000000-0000-4000-8000-000000000000\",\"org_id\":\"org-cool-darkness-12345678\",\"role\":\"admin\",\"joined_at\":\"2024-01-01T00:00:00Z\"},\"user\":{\"email\":\"user@example.com\",\"has_mfa\":false,\"deactivated_at\":\"2024-01-01T00:00:00Z\"}}],\"pagination\":{\"next\":\"next\",\"sort_by\":\"sort_by\",\"sort_order\":\"sort_order\"}}",
+        "value": {
+          "members": [
+            {
+              "member": {
+                "id": "00000000-0000-4000-8000-000000000000",
+                "user_id": "00000000-0000-4000-8000-000000000000",
+                "org_id": "org-cool-darkness-12345678",
+                "role": "admin",
+                "joined_at": "2024-01-01T00:00:00Z"
+              },
+              "user": {
+                "email": "user@example.com",
+                "has_mfa": false,
+                "deactivated_at": "2024-01-01T00:00:00Z"
+              }
+            }
+          ],
+          "pagination": {
+            "next": "next",
+            "sort_by": "sort_by",
+            "sort_order": "sort_order"
+          }
+        }
+      }
+    },
+    {
+      "id": "behavior-48",
       "operationId": "transferOrganizationsProjects",
       "kinds": [
         "auth-application",
@@ -3679,7 +3788,7 @@
       }
     },
     {
-      "id": "behavior-48",
+      "id": "behavior-49",
       "operationId": "assignOrganizationVPCEndpoint",
       "kinds": [
         "auth-application",
@@ -3735,7 +3844,7 @@
       }
     },
     {
-      "id": "behavior-49",
+      "id": "behavior-50",
       "operationId": "getActiveRegions",
       "kinds": [
         "auth-application",
@@ -3799,7 +3908,7 @@
       }
     },
     {
-      "id": "behavior-50",
+      "id": "behavior-51",
       "operationId": "transferUsersProjects",
       "kinds": [
         "auth-application",
@@ -3853,7 +3962,7 @@
       }
     },
     {
-      "id": "behavior-51",
+      "id": "behavior-52",
       "operationId": "createSnapshot",
       "kinds": [
         "auth-application",
@@ -3959,7 +4068,7 @@
       }
     },
     {
-      "id": "behavior-52",
+      "id": "behavior-53",
       "operationId": "restoreSnapshot",
       "kinds": [
         "auth-application",
@@ -4088,7 +4197,7 @@
       }
     },
     {
-      "id": "behavior-53",
+      "id": "behavior-54",
       "operationId": "createBuckets",
       "kinds": [
         "auth-application",
@@ -4150,7 +4259,7 @@
       }
     },
     {
-      "id": "behavior-54",
+      "id": "behavior-55",
       "operationId": "deleteBuckets",
       "kinds": [
         "auth-application",
@@ -4200,7 +4309,7 @@
       }
     },
     {
-      "id": "behavior-55",
+      "id": "behavior-56",
       "operationId": "getStorage",
       "kinds": [
         "auth-application",
@@ -4254,7 +4363,7 @@
       }
     },
     {
-      "id": "behavior-56",
+      "id": "behavior-57",
       "operationId": "queryLogs",
       "kinds": [
         "auth-application",
@@ -4340,7 +4449,7 @@
       }
     },
     {
-      "id": "behavior-57",
+      "id": "behavior-58",
       "operationId": "listLogsFieldValues",
       "kinds": [
         "auth-application",
@@ -4432,7 +4541,7 @@
       }
     },
     {
-      "id": "behavior-58",
+      "id": "behavior-59",
       "operationId": "listBucketsObjects",
       "kinds": [
         "auth-application",
@@ -4528,7 +4637,7 @@
       }
     },
     {
-      "id": "behavior-59",
+      "id": "behavior-60",
       "operationId": "deleteBucketsObject",
       "kinds": [
         "auth-application",
@@ -4579,7 +4688,7 @@
       }
     },
     {
-      "id": "behavior-60",
+      "id": "behavior-61",
       "operationId": "getBucketsObject",
       "kinds": [
         "auth-application",
@@ -4630,7 +4739,7 @@
       }
     },
     {
-      "id": "behavior-61",
+      "id": "behavior-62",
       "operationId": "deleteBucketsObjectsByPrefix",
       "kinds": [
         "auth-application",
@@ -4691,7 +4800,7 @@
       }
     },
     {
-      "id": "behavior-62",
+      "id": "behavior-63",
       "operationId": "presignBucketsObject",
       "kinds": [
         "auth-application",
@@ -4757,7 +4866,7 @@
       }
     },
     {
-      "id": "behavior-63",
+      "id": "behavior-64",
       "operationId": "revealCredential",
       "kinds": [
         "auth-application",
@@ -4811,12 +4920,13 @@
       }
     },
     {
-      "id": "behavior-64",
+      "id": "behavior-65",
       "operationId": "listFunctions",
       "kinds": [
         "auth-application",
         "error-response",
         "json-response",
+        "pagination",
         "path-serialization",
         "query-serialization"
       ],
@@ -4913,7 +5023,7 @@
       }
     },
     {
-      "id": "behavior-65",
+      "id": "behavior-66",
       "operationId": "createFunctionsDeployment",
       "kinds": [
         "auth-application",

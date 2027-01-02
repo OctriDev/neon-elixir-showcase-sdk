@@ -112,7 +112,7 @@ A paginated function has a `_stream!` variant that returns every item. Pages are
 
 ```elixir
 client
-|> OctridevNeon.Buckets.list_objects_stream!("a", "a", "Example Name")
+|> OctridevNeon.Project.list_stream!()
 |> Stream.take(500)
 |> Enum.to_list()
 ```
@@ -157,6 +157,8 @@ Pass the credential your account uses. A token can also be a function without ar
 | `:cookie_auth` | The API key, sent as the `zenith` cookie |
 | `:token_cookie_auth` | The API key, sent as the `keycloak_token` cookie |
 
+A client that is given no credential at all reads `NEON_API_KEY` from the environment when it is made.
+
 ## Configuration
 
 ```elixir
@@ -173,7 +175,7 @@ OctridevNeon.Project.list(client, request_options: [timeout: 60_000])
 
 * Requests go to `https://console.neon.tech/api/v2`. Change it with `:base_url`.
 * An attempt may take 30 seconds.
-* A failed request is tried up to 3 times, on connection errors and on the statuses 408, 425, 429, 500, 502, 503, 504. A `POST` or `PATCH` is repeated only on 429 and 503, when the API did not process it.
+* A failed request is tried up to 3 times, on connection errors and on the statuses 408, 425, 429, 500, 502, 503, 504. A `POST` or `PATCH` is repeated only on 429 and 503, when the API did not process it. A `Retry-After` header is waited for up to 60 seconds; when the API asks for more, the error comes at once.
 * `POST` and `PATCH` requests carry an `Idempotency-Key` header, the same one on every attempt.
 
 `OctridevNeon.Client` lists every option, with middleware and custom HTTP clients.
@@ -205,6 +207,28 @@ end)
 ## Telemetry
 
 Every call emits `[:octridev_neon, :request, :start]`, `:stop` and `:exception` events through [`:telemetry`](https://hexdocs.pm/telemetry). The metadata has the operation, method, path template, status and number of attempts, and the `error` of a call that failed.
+
+## Command-line client
+
+The package also holds `octridev-neon-cli`, with a command for each operation. Install it with Mix, which puts it in `~/.mix/escripts`:
+
+```sh
+mix escript.install hex octridev_neon
+export OCTRIDEV_NEON_AUTH='{"bearerAuth":"..."}'
+octridev-neon-cli --help
+octridev-neon-cli list-projects
+octridev-neon-cli list-projects --all-pages | head
+```
+
+Flags have the types of the API. An object is JSON, a list is a flag given several times, `null` clears a field that may be null, and `-` reads a file or a JSON value from standard input. Results go to standard output as JSON, and the items of a stream or of every page as they arrive, one a line. Problems go to standard error.
+
+| Exit status | Meaning |
+| --- | --- |
+| 0 | The call succeeded. |
+| 1 | The API refused the call, or could not be reached. |
+| 2 | The command was not used right. Nothing was sent. |
+
+`OCTRIDEV_NEON_BASE_URL` sends the commands to another server. `octridev-neon-cli --help` lists the variables a credential can come from. From a checkout, `mix escript.build` writes the tool to the current folder. Using the package as a library never starts it.
 
 ## Links
 
